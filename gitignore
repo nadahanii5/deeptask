@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.ipynb_checkpoints/
+*.ipynb
+
+# VSCode
+.vscode/
+
+# Environment
+venv/
+.env/
+tensorflow_env/
+
+# OS
+.DS_Store
+Thumbs.db
